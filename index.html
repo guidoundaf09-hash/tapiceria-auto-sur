@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tapicería Automotriz Auto Sur</title>
+<meta name="description" content="Tapizado, forrado y restauración de interiores automotrices. Cotiza por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Emblema V de Dominus Faber (vectorial, se reutiliza con <use>).
+     Para usar tu SVG real: reemplaza el <path> por el de tu archivo en assets/ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="v" viewBox="0 0 40 36"><path d="M2 2h7l11 23L31 2h7L22 34h-4z M13 2h4l5 11-2 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio">
+    <!-- LOGO: assets/auto-sur-logo.png -->
+    <img src="assets/auto-sur-logo.png" alt="Logo Auto Sur" width="44" height="44">
+    <span>AUTO SUR</span>
+  </a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+  <nav class="links" id="links">
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#materiales">Materiales</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+    <a class="btn btn-sm" href="#cotizador">Cotizar</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <a class="seal" href="#sello" title="Marca matriz">
+      <svg class="gold" width="22" height="20"><use href="#v"/></svg>
+      <span>Respaldado por <b>DOMINUS FABER</b></span>
+    </a>
+    <h1>Tapicería automotriz<br>Auto Sur</h1>
+    <p class="sub">Ingeniería en interiores. Forro y restauración.</p>
+    <p class="lead">Asientos, techos, pisos y volantes hechos a medida de tu vehículo, con costuras limpias y materiales que aguantan el uso diario.</p>
+    <div class="cta">
+      <a class="btn" data-wa href="#">Cotizar por WhatsApp</a>
+      <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <!-- Reemplaza por una foto real: assets/hero.jpg -->
+    <div class="ph hero-ph" data-img="assets/hero.jpg">
+      <img src="assets/auto-sur-logo.png" alt="Tapicería Automotriz Auto Sur">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="sec" id="servicios">
+  <div class="head"><h2>Servicios de alta precisión</h2><p>Cada trabajo se mide, patrona y confecciona sobre tu vehículo, no sobre uno genérico.</p></div>
+  <div class="cards">
+    <article class="card reveal"><svg viewBox="0 0 48 48"><path d="M16 6h12l3 20h6l3 14H9l3-14h5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><h3>Asientos</h3><p>Tapizado completo o por piezas, con espuma reparada y costuras reforzadas donde más se desgasta.</p></article>
+    <article class="card reveal"><svg viewBox="0 0 48 48"><path d="M6 20c4-10 32-10 36 0v8H6zM6 32h36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><h3>Techos y pisos</h3><p>Cambio de techo caído o manchado y forrado de pisos que se ajusta sin arrugas ni pandeos.</p></article>
+    <article class="card reveal"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="24" cy="24" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 24h12M28 24h12M24 28v12" stroke="currentColor" stroke-width="2.4"/></svg><h3>Volantes a medida</h3><p>Forrado artesanal con el material y la costura que elijas, cómodo en la mano y firme al conducir.</p></article>
+    <article class="card reveal"><svg viewBox="0 0 48 48"><path d="M10 38 30 18l6 6L16 44zM30 18l4-4a4 4 0 0 1 6 6l-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><h3>Restauración de detalles</h3><p>Puertas, consola, parlantes y paneles: recuperamos lo que se ve gastado sin cambiar todo el interior.</p></article>
+  </div>
+</section>
+
+<!-- MATERIALES -->
+<section class="sec alt" id="materiales">
+  <div class="head"><h2>Guía de materiales</h2><p>Sin letra chica: qué se siente, cuánto dura y para quién conviene cada opción.</p></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="mat" id="mat" role="tabpanel"></div>
+  <div class="precision reveal">
+    <h3>Precisión y cuidado técnico</h3>
+    <ul>
+      <li>Patrones tomados del asiento original para un ajuste a medida.</li>
+      <li>Acabados limpios: costuras parejas y bordes sin rebabas.</li>
+      <li>Cuidado con zonas críticas como costuras de airbag y sensores del asiento: se respetan y no se alteran.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="sec" id="galeria">
+  <div class="head"><h2>Galería de trabajos</h2><p>Toca una foto para verla en grande.</p></div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="todo">Todo</button><button data-f="asientos">Asientos</button><button data-f="techos">Techos</button><button data-f="volantes">Volantes</button>
+  </div>
+  <div class="grid" id="grid">
+    <!-- Cada foto: cambia data-img por tu archivo en assets/ (ej. assets/trabajo-1.jpg) -->
+    <figure class="g" data-cat="asientos" data-img="assets/trabajo-1.jpg"><figcaption>Asientos en cuero</figcaption></figure>
+    <figure class="g" data-cat="techos" data-img="assets/trabajo-2.jpg"><figcaption>Techo renovado</figcaption></figure>
+    <figure class="g" data-cat="volantes" data-img="assets/trabajo-3.jpg"><figcaption>Volante forrado</figcaption></figure>
+    <figure class="g" data-cat="asientos" data-img="assets/trabajo-4.jpg"><figcaption>Esquema combinado</figcaption></figure>
+    <figure class="g" data-cat="techos" data-img="assets/trabajo-5.jpg"><figcaption>Piso y techo</figcaption></figure>
+    <figure class="g" data-cat="volantes" data-img="assets/trabajo-6.jpg"><figcaption>Volante deportivo</figcaption></figure>
+  </div>
+
+  <h3 class="ba-title">Antes y después</h3>
+  <div class="ba" id="ba">
+    <div class="ba-layer ph" data-img="assets/despues.jpg"><span>Después</span></div>
+    <div class="ba-layer ba-before ph" data-img="assets/antes.jpg" id="baBefore"><span>Antes</span></div>
+    <div class="ba-line" id="baLine"></div>
+    <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Comparar antes y después">
+  </div>
+</section>
+
+<!-- COTIZADOR -->
+<section class="sec alt" id="cotizador">
+  <div class="head"><h2>Cotizador rápido</h2><p>Elige lo que necesitas y te armamos el mensaje listo para WhatsApp.</p></div>
+  <div class="quote">
+    <form id="qf" onsubmit="return false">
+      <label>Tipo de vehículo
+        <select id="qv"><option>Auto</option><option>SUV / Camioneta</option><option>Camión / Furgoneta</option><option>Clásico</option></select></label>
+      <label>Servicio
+        <select id="qs"><option>Asientos</option><option>Techos y pisos</option><option>Volante a medida</option><option>Restauración de detalles</option></select></label>
+      <label>Material de interés
+        <select id="qm"><option>Cuero</option><option>Sintético de alta gama</option><option>Combinado</option><option>Tela / acabado especial</option><option>Aún no sé, quiero asesoría</option></select></label>
+      <label>Nota (modelo, año, detalle)
+        <textarea id="qn" rows="3" placeholder="Ej: Chevrolet Aveo 2014, asientos desgastados"></textarea></label>
+    </form>
+    <div class="out">
+      <p class="small">Vista previa del mensaje</p>
+      <blockquote id="qp"></blockquote>
+      <a class="btn" id="qa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <ul class="info">
+        <li><b>Ciudad:</b> <span data-cfg="ciudad"></span></li>
+        <li><b>Horario:</b> <span data-cfg="horario"></span></li>
+        <li><b>WhatsApp:</b> <span data-cfg="telefono"></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="sello">
+  <div class="foot-grid">
+    <div><h4>Tapicería Automotriz Auto Sur</h4><p>Tapizado, forrado y restauración de interiores automotrices, hechos a medida.</p></div>
+    <div><h4>Enlaces</h4><a href="#servicios">Servicios</a><a href="#materiales">Materiales</a><a href="#galeria">Galería</a><a href="#cotizador">Cotizar</a></div>
+    <div><h4>Contacto</h4><span data-cfg="ciudad"></span><span data-cfg="horario"></span><a data-social="instagram" href="#">Instagram</a><a data-social="facebook" href="#">Facebook</a></div>
+  </div>
+  <div class="seal-foot">
+    <!-- Sello: puedes usar assets/dominus-faber.png en lugar del SVG -->
+    <svg class="gold" width="26" height="24"><use href="#v"/></svg>
+    <span>Respaldado por <b>DOMINUS FABER</b> · Imperium · Creatio · Futurum</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
